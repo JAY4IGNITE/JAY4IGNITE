@@ -29,9 +29,7 @@
 
 <h2 align="center">About Me</h2>
 
-<table>
-<tr>
-<td>
+<div align="center">
   <!-- Original laptop sticker is embedded in this self-contained SVG. -->
   <img src="assets/about-quote.svg" width="800" alt="Build the tools you wish existed.">
   <br><br>
@@ -43,9 +41,7 @@
   <p><a href="https://www.codechef.com/users/jay4ignite"><img src="assets/codechef.svg" width="24" height="24" alt="CodeChef" align="absmiddle"></a>&nbsp;
   <strong>560</strong> problems solved &nbsp;&middot;&nbsp; <strong>1,400</strong> contest rating</p>
   <sub>Profile statistics checked on 29 November 2026.</sub>
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
