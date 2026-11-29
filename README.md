@@ -16,10 +16,10 @@
 <br>  
 
 <!-- SOCIALS -->
-<a href="https://linkedin.com/in/JAY4IGNITE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:jayasaikrishnavasamsetti@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://krishna-70gf.onrender.com"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=render&logoColor=white" alt="Portfolio"></a>
-<a href="https://leetcode.com/u/krishna_0409"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="https://linkedin.com/in/JAY4IGNITE" title="LinkedIn"><img src="assets/social-linkedin.svg" width="48" height="48" alt="LinkedIn"></a>&nbsp;&nbsp;
+<a href="mailto:jayasaikrishnavasamsetti@gmail.com" title="Email"><img src="assets/social-email.svg" width="48" height="48" alt="Email"></a>&nbsp;&nbsp;
+<a href="https://krishna-70gf.onrender.com" title="Portfolio"><img src="assets/social-portfolio.svg" width="48" height="48" alt="Portfolio"></a>&nbsp;&nbsp;
+<a href="https://leetcode.com/u/krishna_0409" title="LeetCode"><img src="assets/social-leetcode.svg" width="48" height="48" alt="LeetCode"></a>
 <br>
 <img align="left" src="assets/cat.png" height="85" alt="Cute Cat">
 <img align="right" src="assets/cat_peace.png" height="95" alt="Peace Cat">
