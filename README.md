@@ -29,13 +29,26 @@
 
 <h2 align="center">About Me</h2>
 
-<img align="right" src="assets/laptop_sprite.png" width="130" alt="Coding Sprite">
-
-I'm **Jaya Sai Krishna**, a Computer Science and Engineering student at **Aditya University**. I build web applications with Python and AI, with projects spanning adaptive learning and tools for understanding code.
-
-I'm currently strengthening my foundations in **data structures and algorithms** alongside project work. You can explore what I've been building in [StudyForge-AI](https://github.com/JAY4IGNITE/StudyForge-AI) and [IntelliRepo](https://github.com/JAY4IGNITE/IntelliRepo).
-
-I got into coding to build the tools I wanted to use. That still shapes the projects I choose.
+<table>
+<tr>
+<td>
+  <!-- Original laptop sticker is embedded in this self-contained SVG. -->
+  <img src="assets/about-quote.svg" width="800" alt="Build the tools you wish existed.">
+  <br><br>
+  <p><strong>Currently studying</strong><br>
+  Computer Science and Engineering at <strong>Aditya University</strong>, with a focus on data structures and algorithms.</p>
+  <p><strong>Project Space Hackathon</strong><br>
+  Our team placed <strong>2nd among 160 teams</strong>.</p>
+  <hr>
+  <p><strong>Coding profiles</strong></p>
+  <p><a href="https://leetcode.com/u/krishna_0409/">LeetCode</a><br>
+  <strong>454</strong> problems solved &nbsp;&middot;&nbsp; <strong>1,689</strong> contest rating</p>
+  <p><a href="https://www.codechef.com/users/jay4ignite">CodeChef</a><br>
+  <strong>560</strong> problems solved &nbsp;&middot;&nbsp; <strong>1,400</strong> contest rating</p>
+  <sub>Profile statistics checked on 29 November 2026.</sub>
+</td>
+</tr>
+</table>
 
 <br>
 
