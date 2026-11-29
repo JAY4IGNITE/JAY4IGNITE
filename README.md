@@ -94,12 +94,6 @@ Hi, I'm **Jaya Sai Krishna**, a **Full Stack Python AI Developer**. I build inte
   <img src="assets/metrics.languages.svg" width="100%" alt="most used languages">
 </td>
 </tr>
-<tr>
-<td colspan="2" align="center" valign="top">
-  <br>
-  <img src="assets/metrics.leetcode.svg" width="60%" alt="LeetCode Stats">
-</td>
-</tr>
 </table>
 
 </div>

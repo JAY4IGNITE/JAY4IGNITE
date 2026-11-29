@@ -63,21 +63,3 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_indepth: no
           plugin_languages_sections: most-used
-
-
-
-      # ------------------------------------------------------------------ #
-      # LeetCode statistics
-      # ------------------------------------------------------------------ #
-      - name: LeetCode
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
-        with:
-          token: NOT_NEEDED
-          user: JAY4IGNITE
-          filename: assets/metrics.leetcode.svg
-          base: ""
-          config_timezone: Asia/Kolkata
-          plugin_leetcode: yes
-          plugin_leetcode_user: krishna_0409
-          plugin_leetcode_sections: solved, skills
