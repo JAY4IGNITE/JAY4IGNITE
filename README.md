@@ -35,15 +35,12 @@
   <!-- Original laptop sticker is embedded in this self-contained SVG. -->
   <img src="assets/about-quote.svg" width="800" alt="Build the tools you wish existed.">
   <br><br>
-  <p><strong>Currently studying</strong><br>
-  Computer Science and Engineering at <strong>Aditya University</strong>, with a focus on data structures and algorithms.</p>
-  <p><strong>Project Space Hackathon</strong><br>
-  Our team placed <strong>2nd among 160 teams</strong>.</p>
+  <p>I'm studying Computer Science and Engineering at <strong>Aditya University</strong>, with a focus on data structures and algorithms.</p>
+  <p>Our team placed <strong>2nd among 160 teams</strong> at the <strong>Project Space Hackathon</strong>.</p>
   <hr>
-  <p><strong>Coding profiles</strong></p>
-  <p><a href="https://leetcode.com/u/krishna_0409/">LeetCode</a><br>
+  <p><a href="https://leetcode.com/u/krishna_0409/"><img src="assets/leetcode.svg" width="24" height="24" alt="LeetCode" align="absmiddle"></a>&nbsp;
   <strong>454</strong> problems solved &nbsp;&middot;&nbsp; <strong>1,689</strong> contest rating</p>
-  <p><a href="https://www.codechef.com/users/jay4ignite">CodeChef</a><br>
+  <p><a href="https://www.codechef.com/users/jay4ignite"><img src="assets/codechef.svg" width="24" height="24" alt="CodeChef" align="absmiddle"></a>&nbsp;
   <strong>560</strong> problems solved &nbsp;&middot;&nbsp; <strong>1,400</strong> contest rating</p>
   <sub>Profile statistics checked on 29 November 2026.</sub>
 </td>
