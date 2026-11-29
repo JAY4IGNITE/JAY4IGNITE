@@ -31,11 +31,11 @@
 
 <img align="right" src="assets/laptop_sprite.png" width="130" alt="Coding Sprite">
 
-Hi, I'm **Jaya Sai Krishna**, a **Full Stack Python AI Developer**. I build intelligent applications that bridge the gap between AI and the web, and I'm currently diving deep into mastering **Data Structures & Algorithms**.
+I'm **Jaya Sai Krishna**, a Computer Science and Engineering student at **Aditya University**. I build web applications with Python and AI, with projects spanning adaptive learning and tools for understanding code.
 
-- 🎓 **Computer Science and Engineering** student at **Aditya University**
-- 🧠 Learning **Data Structures & Algorithms**
-- ⚡ Fun fact: **I started coding seriously because I wanted to build things I wished existed.**
+I'm currently strengthening my foundations in **data structures and algorithms** alongside project work. You can explore what I've been building in [StudyForge-AI](https://github.com/JAY4IGNITE/StudyForge-AI) and [IntelliRepo](https://github.com/JAY4IGNITE/IntelliRepo).
+
+I got into coding to build the tools I wanted to use. That still shapes the projects I choose.
 
 <br>
 
