@@ -20,9 +20,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
-      - name: Keep README contribution views static
-        run: python3 scripts/static_contrib.py
       
       # Commit the generated SVGs to the main branch
       - name: Commit & Push

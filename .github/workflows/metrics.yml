@@ -25,7 +25,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: JAY4IGNITE
           filename: assets/metrics.base.svg
-          config_animations: no
           base: header, activity, community, repositories, metadata
 
       # ------------------------------------------------------------------ #
@@ -38,7 +37,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: JAY4IGNITE
           filename: assets/metrics.habits.svg
-          config_animations: no
           base: ""
           config_timezone: Asia/Kolkata
           plugin_habits: yes
@@ -58,7 +56,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: JAY4IGNITE
           filename: assets/metrics.languages.svg
-          config_animations: no
           base: ""
           config_timezone: Asia/Kolkata
           plugin_languages: yes
