@@ -7,7 +7,7 @@
       <stop offset="1" stop-color="#3b1c10"/>
     </linearGradient>
   </defs>
-  
+
   <rect width="800" height="240" fill="url(#warm)"/>
   <g font-family="Georgia, 'Times New Roman', serif" font-size="56">
     <text x="36" y="99" fill="#fff4e8">Build the tools</text>

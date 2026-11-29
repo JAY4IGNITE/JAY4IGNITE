@@ -18,7 +18,7 @@
 
 <h2>About Me</h2>
   <!-- Original laptop sticker is embedded in this self-contained SVG. -->
-  <img src="assets/about-quote.svg" width="800" height="240" alt="Build the tools you wish existed.">
+  <img src="assets/about-quote.svg" width="800" alt="Build the tools you wish existed.">
   <br><br>
   <p>I'm studying Computer Science and Engineering at <strong>Aditya University</strong>, with a focus on data structures and algorithms.</p>
   <p>Our team placed <strong>2nd among 160 teams</strong> at the <strong>Project Space Hackathon</strong>.</p>
@@ -35,7 +35,7 @@
 <h2>Tech Stack</h2>
 
 <p><strong>Web development</strong></p>
-<p><img src="assets/tech-web.svg" width="368" height="40" alt="Web development"></p>
+<p><img src="assets/tech-web.svg" width="368" alt="Web development"></p>
 
 <p><strong>Backend &amp; databases</strong></p>
 <p><img src="assets/tech-backend.svg" width="181" height="40" alt="Backend &amp; databases"></p>
@@ -55,15 +55,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-gitblock.svg">
-  <img src="profile-3d-contrib/profile-night-green.svg" width="800" height="531" alt="3D contribution calendar">
+  <img src="profile-3d-contrib/profile-night-green.svg" width="800" alt="3D contribution calendar">
 </picture>
 
 <hr>
 
 <h2>Statistics</h2>
 
-<p><img src="assets/metrics.base.svg" width="480" height="367" alt="GitHub statistics"></p>
-<p><img src="assets/metrics.languages.svg" width="480" height="166" alt="Most used languages"></p>
+<p><img src="assets/metrics.base.svg" width="480" alt="GitHub statistics"></p>
+<p><img src="assets/metrics.languages.svg" width="480" alt="Most used languages"></p>
 
 <hr>
 
@@ -76,7 +76,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-RevenueOS-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-RevenueOS-light.svg">
-      <img src="assets/card-RevenueOS-dark.svg" width="420" height="132" alt="RevenueOS">
+      <img src="assets/card-RevenueOS-dark.svg" width="420" alt="RevenueOS">
     </picture>
   </a>
 </p>
@@ -86,7 +86,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-StudyForge-AI-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-StudyForge-AI-light.svg">
-      <img src="assets/card-StudyForge-AI-dark.svg" width="420" height="132" alt="StudyForge-AI">
+      <img src="assets/card-StudyForge-AI-dark.svg" width="420" alt="StudyForge-AI">
     </picture>
   </a>
 </p>
@@ -96,7 +96,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-IntelliRepo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-IntelliRepo-light.svg">
-      <img src="assets/card-IntelliRepo-dark.svg" width="420" height="132" alt="IntelliRepo">
+      <img src="assets/card-IntelliRepo-dark.svg" width="420" alt="IntelliRepo">
     </picture>
   </a>
 </p>
@@ -106,7 +106,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-EaseMotion-css-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-EaseMotion-css-light.svg">
-      <img src="assets/card-EaseMotion-css-dark.svg" width="420" height="132" alt="EaseMotion-css">
+      <img src="assets/card-EaseMotion-css-dark.svg" width="420" alt="EaseMotion-css">
     </picture>
   </a>
 </p>
