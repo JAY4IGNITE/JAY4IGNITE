@@ -1,140 +1,116 @@
-<!-- Keep each section in normal flow: no floats, tables, or fixed heights on wide images. -->
+<!-- SVG panels share a dark navy-to-charcoal gradient. Mobile sources keep text readable.
+     Regenerate with: python scripts/profile_design.py
+     GitHub controls the surrounding page background. -->
 <div align="center">
 
-<img src="assets/portrait.svg" width="280" alt="Jaya Sai Krishna, rendered as a dot matrix">
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/intro-mobile.svg">
+    <img src="assets/profile/intro.svg" width="800" alt="Jaya Sai Krishna. Full Stack Python and AI Developer.">
+  </picture>
+</p>
 
 <p>
-<a href="https://github.com/JAY4IGNITE">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2600&amp;pause=900&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Jaya+Sai+Krishna;Full+Stack+Python+AI+Developer;Enthusiastic+to+Learn+DSA;01100011+01101111+01100100+01100101" alt="Jaya Sai Krishna - Full Stack Python &amp; AI Developer">
+<a href="https://linkedin.com/in/JAY4IGNITE" title="LinkedIn"><img src="assets/social-linkedin.svg" width="48" height="48" alt="LinkedIn"></a>
+<a href="mailto:jayasaikrishnavasamsetti@gmail.com" title="Email"><img src="assets/social-email.svg" width="48" height="48" alt="Email"></a>
+<a href="https://krishna-70gf.onrender.com" title="Portfolio"><img src="assets/social-portfolio.svg" width="48" height="48" alt="Portfolio"></a>
+<a href="https://leetcode.com/u/krishna_0409" title="LeetCode"><img src="assets/social-leetcode.svg" width="48" height="48" alt="LeetCode"></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/cats-mobile.svg">
+    <img src="assets/profile/cats.svg" width="800" alt="Original cat stickers, left and right below the social links.">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/about-mobile.svg">
+    <img src="assets/profile/about.svg" width="800" alt="Build the tools you wish existed. Computer Science and Engineering at Aditya University; learning data structures and algorithms. Our team placed 2nd among 160 teams at the Project Space Hackathon.">
+  </picture>
+</p>
+
+<p>
+<a href="https://leetcode.com/u/krishna_0409/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/leetcode-mobile.svg">
+    <img src="assets/profile/leetcode.svg" width="800" alt="LeetCode: 454 problems solved; contest rating 1,689.">
+  </picture>
 </a>
 </p>
 
 <p>
-<a href="https://linkedin.com/in/JAY4IGNITE" title="LinkedIn"><img src="assets/social-linkedin.svg" width="48" height="48" alt="LinkedIn"></a>&nbsp;&nbsp;
-<a href="mailto:jayasaikrishnavasamsetti@gmail.com" title="Email"><img src="assets/social-email.svg" width="48" height="48" alt="Email"></a>&nbsp;&nbsp;
-<a href="https://krishna-70gf.onrender.com" title="Portfolio"><img src="assets/social-portfolio.svg" width="48" height="48" alt="Portfolio"></a>&nbsp;&nbsp;
-<a href="https://leetcode.com/u/krishna_0409" title="LeetCode"><img src="assets/social-leetcode.svg" width="48" height="48" alt="LeetCode"></a>
+<a href="https://www.codechef.com/users/jay4ignite">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/codechef-mobile.svg">
+    <img src="assets/profile/codechef.svg" width="800" alt="CodeChef: 560 problems solved; contest rating 1,400. Profile statistics checked 29 November 2026.">
+  </picture>
+</a>
 </p>
-
-<p><img src="assets/stickers-social.svg" width="720" alt="Cat on the left and peace cat on the right"></p>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<!-- Quote includes the original laptop sticker. -->
-<p><img src="assets/about-quote.svg" width="720" alt="Build the tools you wish existed."></p>
-
-<p>I'm studying Computer Science and Engineering at <strong>Aditya University</strong>,<br>
-with a focus on data structures and algorithms.</p>
-
-<p>Our team placed <strong>2nd among 160 teams</strong><br>
-at the <strong>Project Space Hackathon</strong>.</p>
-
-<p>
-  <a href="https://leetcode.com/u/krishna_0409/" title="LeetCode"><img src="assets/leetcode.svg" width="24" height="24" alt="LeetCode" align="absmiddle"></a>&nbsp;
-  <strong>454</strong> solved &nbsp;&middot;&nbsp; <strong>1,689</strong> contest rating
-</p>
-<p>
-  <a href="https://www.codechef.com/users/jay4ignite" title="CodeChef"><img src="assets/codechef.svg" width="24" height="24" alt="CodeChef" align="absmiddle"></a>&nbsp;
-  <strong>560</strong> solved &nbsp;&middot;&nbsp; <strong>1,400</strong> contest rating
-</p>
-
-<p><sub>Profile statistics checked on 29 November 2026.</sub></p>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<!-- Technology groups remain separate so they can scale on small screens. -->
-<p><img src="assets/tech-web.svg" width="368" alt="Web development: React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Vite, Three.js"></p>
-<p><img src="assets/tech-backend.svg" width="181" alt="Backend and databases: Node.js, Java, PostgreSQL, MongoDB"></p>
-<p><img src="assets/tech-core.svg" width="181" alt="AI and core languages: Python, C++, PyTorch, TensorFlow"></p>
-<p><img src="assets/tech-tools.svg" width="228" alt="Tools: Git, GitHub, VS Code, Windows, Vercel"></p>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-gitblock.svg">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="720" alt="3D contribution calendar">
-</picture>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="dist/snake.svg">
-    <img src="dist/snake.svg" width="720" alt="Snake eating the contribution graph">
+    <source media="(max-width: 600px)" srcset="assets/profile/skills-mobile.svg">
+    <img src="assets/profile/skills.svg" width="800" alt="Technologies: React, TypeScript, JavaScript, Tailwind, HTML, CSS, Vite, Three.js, Node.js, Java, PostgreSQL, MongoDB, Python, C++, PyTorch, TensorFlow, Git, GitHub, VS Code, Windows and Vercel.">
   </picture>
 </p>
 
-</div>
-
-<br>
-
-<div align="center">
-
-<p><img src="assets/stickers-statistics.svg" width="720" alt="Music sprite on the left and detective sprite on the right"></p>
-
-<p><img src="assets/metrics.base.svg" width="480" alt="GitHub statistics"></p>
-<p><img src="assets/metrics.languages.svg" width="480" alt="Most used languages"></p>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<p><img src="assets/stickers-projects.svg" width="720" alt="Astronaut on the right above the projects"></p>
-
-<!-- One project per row keeps card text readable without horizontal scrolling. -->
-
 <p>
-  <a href="https://github.com/JAY4IGNITE/RevenueOS">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-RevenueOS-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-RevenueOS-light.svg">
-      <img src="assets/card-RevenueOS-dark.svg" width="420" alt="RevenueOS">
-    </picture>
-  </a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/activity-mobile.svg">
+    <img src="assets/profile/activity.svg" width="800" alt="3D contribution calendar and contribution snake.">
+  </picture>
 </p>
 
 <p>
-  <a href="https://github.com/JAY4IGNITE/StudyForge-AI">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-StudyForge-AI-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-StudyForge-AI-light.svg">
-      <img src="assets/card-StudyForge-AI-dark.svg" width="420" alt="StudyForge-AI">
-    </picture>
-  </a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/statistics-mobile.svg">
+    <img src="assets/profile/statistics.svg" width="800" alt="GitHub stars, public repositories, followers, contributions, streaks and language percentages. Original music sticker on the left and detective sticker on the right.">
+  </picture>
 </p>
 
 <p>
-  <a href="https://github.com/JAY4IGNITE/IntelliRepo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-IntelliRepo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-IntelliRepo-light.svg">
-      <img src="assets/card-IntelliRepo-dark.svg" width="420" alt="IntelliRepo">
-    </picture>
-  </a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/astronaut-mobile.svg">
+    <img src="assets/profile/astronaut.svg" width="800" alt="Original astronaut sticker on the right above the projects.">
+  </picture>
 </p>
 
 <p>
-  <a href="https://github.com/JAY4IGNITE/EaseMotion-css">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-EaseMotion-css-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-EaseMotion-css-light.svg">
-      <img src="assets/card-EaseMotion-css-dark.svg" width="420" alt="EaseMotion-css">
-    </picture>
-  </a>
+<a href="https://github.com/JAY4IGNITE/RevenueOS">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/RevenueOS-mobile.svg">
+    <img src="assets/profile/RevenueOS.svg" width="800" alt="RevenueOS: AI revenue optimization.">
+  </picture>
+</a>
+</p>
+
+<p>
+<a href="https://github.com/JAY4IGNITE/StudyForge-AI">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/StudyForge-AI-mobile.svg">
+    <img src="assets/profile/StudyForge-AI.svg" width="800" alt="StudyForge-AI: Adaptive learning and personalized practice.">
+  </picture>
+</a>
+</p>
+
+<p>
+<a href="https://github.com/JAY4IGNITE/IntelliRepo">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/IntelliRepo-mobile.svg">
+    <img src="assets/profile/IntelliRepo.svg" width="800" alt="IntelliRepo: Software architecture analysis and code intelligence.">
+  </picture>
+</a>
+</p>
+
+<p>
+<a href="https://github.com/JAY4IGNITE/EaseMotion-css">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/EaseMotion-css-mobile.svg">
+    <img src="assets/profile/EaseMotion-css.svg" width="800" alt="EaseMotion-css: CSS animations and reusable components.">
+  </picture>
+</a>
 </p>
 
 </div>
