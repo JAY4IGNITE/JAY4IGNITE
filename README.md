@@ -29,13 +29,16 @@
 
 <h2 align="center">About Me</h2>
 
-<img align="right" src="assets/laptop_sprite.png" width="130" alt="Coding Sprite">
+<!-- Animated gradient panel with the original assets/laptop_sprite.png sticker embedded.
+     Regenerate both layouts with: python scripts/about.py -->
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/about-me-mobile.svg">
+  <img src="assets/about-me.svg" width="100%" alt="I'm Jaya Sai Krishna, a CSE student at Aditya University. I build useful web applications with Python and AI, from adaptive learning to code intelligence. I got into coding to build the tools I wanted to use. That still shapes the projects I choose. Currently strengthening my DSA foundations through project work. Orange coding sticker beside my introduction.">
+</picture>
 
-I'm **Jaya Sai Krishna**, a Computer Science and Engineering student at **Aditya University**. I build web applications with Python and AI, with projects spanning adaptive learning and tools for understanding code.
-
-I'm currently strengthening my foundations in **data structures and algorithms** alongside project work. You can explore what I've been building in [StudyForge-AI](https://github.com/JAY4IGNITE/StudyForge-AI) and [IntelliRepo](https://github.com/JAY4IGNITE/IntelliRepo).
-
-I got into coding to build the tools I wanted to use. That still shapes the projects I choose.
+<p align="center">
+  Explore my work: <a href="https://github.com/JAY4IGNITE/StudyForge-AI">StudyForge-AI</a> &nbsp;·&nbsp; <a href="https://github.com/JAY4IGNITE/IntelliRepo">IntelliRepo</a>
+</p>
 
 <br>
 
