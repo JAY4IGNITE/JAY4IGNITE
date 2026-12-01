@@ -154,17 +154,6 @@
 </tr>
 </table>
 
-<sub>
-
-| project | live | stack |
-|---|---|---|
-| **[RevenueOS](https://github.com/JAY4IGNITE/RevenueOS)** | - | `Python` `AI` |
-| **[StudyForge-AI](https://github.com/JAY4IGNITE/StudyForge-AI)** | - | `TypeScript` `AI` |
-| **[IntelliRepo](https://github.com/JAY4IGNITE/IntelliRepo)** | - | `TypeScript` `Code Intelligence` |
-| **[EaseMotion-css](https://github.com/JAY4IGNITE/EaseMotion-css)** | - | `CSS` `Framework` |
-
-</sub>
-
 </div>
 
 <br>
