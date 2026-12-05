@@ -36,10 +36,6 @@
   <img src="assets/about-me.svg" width="100%" alt="I'm Jaya Sai Krishna, a CSE student at Aditya University. I build useful web applications with Python and AI, from adaptive learning to code intelligence. I got into coding to build the tools I wanted to use. That still shapes the projects I choose. Currently strengthening my DSA foundations through project work. Orange coding sticker beside my introduction.">
 </picture>
 
-<p align="center">
-  Explore my work: <a href="https://github.com/JAY4IGNITE/StudyForge-AI">StudyForge-AI</a> &nbsp;·&nbsp; <a href="https://github.com/JAY4IGNITE/IntelliRepo">IntelliRepo</a>
-</p>
-
 <br>
 
 <h2 align="center">Tech Stack</h2>
